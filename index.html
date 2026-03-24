@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>as-8</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .none {
+            display: none !important;
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav style="top: 0; right: 0; left: 0; z-index: 55555555; "
+        class="navbar navbar-expand-lg sticky-top bg-body-tertiary border">
+        <div class="container ">
+            <div class="navbar-brand bg-danger d-flex p-3 justify-content-center align-items-center rounded-circle"
+                href="#">
+                <span class="logo-circle">
+                    <i class="fa-solid fa-utensils text-white " style="width: 45px; height: 45px;"></i>
+                </span>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarText">
+                <div class="navbar-nav me-auto  ">
+                    <div class="nav-left">
+                        <h1 class="nav-link-1  fs-4">
+                            What's For Dinner </h1>
+
+                        <p class="nav-link-2 ms-2 ">Your daily meal inspiration</p>
+                    </div>
+
+                </div>
+                <div class="navbar-right d-flex fs-5 gap-4 me-4 ">
+                    <a href="#"><i class="fa-solid fa-bookmark bookmark "></i></a>
+                    <a href="#"><i class="fa-solid fa-clock-rotate-left"></i></a>
+                    <a href="#"><i class="fa-solid fa-gear"></i></a>
+
+                </div>
+                <div class="img-right">
+                    <img src="images/avatar-2.jpg" alt="young-man">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div style=" background-color: burlywood;" class="style-container   ">
+        <div class="container  py-5   ">
+            <div class="row">
+                <!-- start  left picture--------------------------------------------------------- -->
+                <div class="col-md-5  p-0  ">
+                    <div>
+                        <div style="width: 450px;" class=" inner position-relative ">
+                            <img id="img" style=" width: 100%; object-fit:cover ; border-radius: 10px 0 0 10px; class"
+                                src="images/image1.avif" alt="meal">
+                            <div style="top: 20px; left: 20px;" class="position-absolute details-1  p-2 ">
+                                <i class="fa-solid fa-star  star"></i>
+                                <span id="rate" class="fw-bold">4.6</span>
+                                <span id="reviews">(278 reviews)</span>
+                            </div>
+                            <div style="bottom: 20px; left: 15px; right: 2px;  background-color: #fff; border-radius: 20px; "
+                                class="position-absolute p-1 ms-2 me-5 object-fit-cover ">
+                                <div style="text-align: center; " class="row">
+                                    <div class="col-4 p-2 ">
+                                        <i style="color: #ff6900;" class="fa-solid fa-clock"></i>
+                                        <p class="mb-0">prep Time</p>
+                                        <span id="prepTime">15 min</span>
+                                    </div>
+                                    <div class="col-4 mt-1 mt-2">
+
+                                        <i style="color: #fb2c36;" class="fa-solid fa-fire-burner "></i>
+                                        <p class="mb-0">Cook Time</p>
+                                        <span id="cookTime">30 min</span>
+                                    </div>
+                                    <div class="col-4 mt-2">
+                                        <i style="color: #2b7fff;" class="fa-solid fa-users"></i>
+                                        <p class="mb-0">Servings</p>
+                                        <span id="servings">4 people</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- end left picture--------------------------------------------------------------------- -->
+                <!-- start content-------------------------------------------------------------------- -->
+                <div class="col-md-7 ">
+                    <div class="inner ms-5 mt-5">
+                        <!--start tags----------------------------------------------------- -->
+                        <div class="tag mb-2 ">
+                            <span id="difficulty" class="badge rounded-pill text-bg-success">Easy</span>
+                            <span id="nationality" class="badge rounded-pill text-bg-primary">American</span>
+                        </div>
+                        <!--end tags--------------------------------------------- -->
+                        <!-- logos--------------------- -->
+                        <div class="right d-flex">
+                            <div class="title">
+                                <h2 id="mealName">Beef Tacos</h2>
+                                <p id="description" class="m-0">Flavorful Mexican tacos with seasoned ground beef</p>
+                            </div>
+                            <div style="color: orangered;" class="logo-right ms-5    ">
+                                <i style="background-color: oklch(95.4% .038 75.164); width: 50px;
+                         height: 50px; border-radius: 15px; " class="fa-solid fa-bookmark bookmark pt-3 "></i>
+
+                                <i style="background-color: oklch(95.4% .038 75.164); width: 60px; height: 50px; border-radius: 15px; "
+                                    class="fa-solid fa-share-nodes pt-3 ms-2 "></i>
+                            </div>
+                        </div>
+                        <!-- warning------------------- ----------------------------------------->
+                        <div id="alert" style="background-color: #fef2f2; border-radius: 10px; ; "
+                            class=" d-flex align-items-center border-start border-4 border-danger mt-3">
+                            <div class="warning-triangle">
+                                <i style="color: red;" class="fa-solid fa-triangle-exclamation  ms-4 fs-5"></i>
+                            </div>
+                            <div class="warning-details p-3">
+                                <h5 style="color: #b33942; font-size: 15px;" class=" m-0 ">Extended Preparation Time
+                                </h5>
+                                <p style="color: #e91720;">This recipe requires more than 45 minutes to prepare.
+                                    Plan
+                                    accordingly!</p>
+                            </div>
+                        </div>
+                        <!-- warning------------------------------------------ ----------------->
+                        <!-- logos---------------------- -->
+                        <!-- navs & taps -->
+                        <ul class="nav nav-tabs mt-3" id="myTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="Ingredients-tab" data-bs-toggle="tab"
+                                    data-bs-target="#Ingredients-tab-pane" type="button" role="tab"
+                                    aria-controls="Ingredients-tab-pane" aria-selected="true">
+                                    <i class="fa-solid fa-list"></i>
+                                    Ingredients</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="Instructions-tab" data-bs-toggle="tab"
+                                    data-bs-target="#Instructions-tab-pane" type="button" role="tab"
+                                    aria-controls="Instructions-tab-pane" aria-selected="false">
+                                    <i class="fa-solid fa-book-open"></i>
+                                    Instructions</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="Nutrition-tab" data-bs-toggle="tab"
+                                    data-bs-target="#Nutrition-tab-pane" type="button" role="tab"
+                                    aria-controls="Nutrition-tab-pane" aria-selected="false">
+                                    <i class="fa fa-pie-chart"></i>
+                                    Nutrition</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="Tips-tab" data-bs-toggle="tab"
+                                    data-bs-target="#Tips-tab-pane" type="button" role="tab"
+                                    aria-controls="Tips-tab-pane" aria-selected="false">
+                                    <i class="fa-solid fa-lightbulb"></i>
+                                    Chef's Tips</button>
+                            </li>
+
+
+                        </ul>
+                        <div class="tab-content" id="myTabContent">
+                            <div class="tab-pane fade show active" id="Ingredients-tab-pane" role="tabpanel"
+                                aria-labelledby="Ingredients-tab" tabindex="0">
+                                <ul id="ingredients" style="background-color: #fff9ec; border: 2px solid;"
+                                    class="mt-5 list-unstyled ms-3 p-3 ">
+                                    <li class="d-flex "><span
+                                            style="width: 20px; height: 20px; border-radius: 50%; background-color: #ff6900 ; color: white; "
+                                            class="p-2  d-flex justify-content-center align-items-center  me-2  ">1</span>
+                                        500g ground beef
+                                    </li>
+                                    <li class="d-flex mt-2"><span
+                                            style="width: 20px; height: 20px; border-radius: 50%; background-color: #ff6900 ; color: white; "
+                                            class="p-2  d-flex justify-content-center align-items-center  me-2 ">2</span>
+                                        8 taco shells
+                                    </li>
+                                    <li class="d-flex mt-2"><span
+                                            style="width: 20px; height: 20px; border-radius: 50%; background-color: #ff6900 ; color: white; "
+                                            class="p-2  d-flex justify-content-center align-items-center  me-2 ">3</span>
+                                        1 onion, diced
+                                    </li>
+                                    <li class="d-flex mt-2"><span
+                                            style="width: 20px; height: 20px; border-radius: 50%; background-color: #ff6900 ; color: white; "
+                                            class="p-2  d-flex justify-content-center align-items-center  me-2 ">4</span>
+                                        2 tablespoons taco seasoning
+                                    </li>
+                                    <li class="d-flex mt-2"><span
+                                            style="width: 20px; height: 20px; border-radius: 50%; background-color: #ff6900 ; color: white; "
+                                            class="p-2  d-flex justify-content-center align-items-center  me-2 ">5</span>
+                                        Shredded lettuce
+                                    </li>
+                                    <li class="d-flex mt-2"><span
+                                            style="width: 20px; height: 20px; border-radius: 50%; background-color: #ff6900 ; color: white; "
+                                            class="p-2  d-flex justify-content-center align-items-center  me-2 ">6</span>
+                                        Diced tomatoes
+                                    </li>
+                                    <li class="d-flex mt-2"><span
+                                            style="width: 20px; height: 20px; border-radius: 50%; background-color: #ff6900 ; color: white; "
+                                            class="p-2  d-flex justify-content-center align-items-center  me-2 ">7</span>
+                                        Shredded cheddar cheese
+                                    </li>
+                                    <li class="d-flex mt-2"><span
+                                            style="width: 20px; height: 20px; border-radius: 50%; background-color: #ff6900 ; color: white; "
+                                            class="p-2  d-flex justify-content-center align-items-center  me-2 ">8</span>
+                                        Sour cream
+                                    </li>
+                                    <li class="d-flex mt-2"><span
+                                            style="width: 20px; height: 20px; border-radius: 50%; background-color: #ff6900 ; color: white; "
+                                            class="p-2  d-flex justify-content-center align-items-center  me-2 ">9</span>
+                                        Salsa
+                                    </li>
+
+                                </ul>
+                            </div>
+                            <div class="tab-pane fade" id="Instructions-tab-pane" role="tabpanel"
+                                aria-labelledby="Instructions-tab" tabindex="0">
+                                <ul id="instructions" style="background-color: #fff9ec; border: 2px solid;  ;"
+                                    class=" list-unstyled ms-2 p-4 mt-5   ">
+                                    <li class="d-flex "><span
+                                            style="width: 40px; height: 40px; border-radius: 40%; background-color: #ff6900 ; color: white; "
+                                            class="p-3  d-flex justify-content-center align-items-center  me-2  ">1</span>
+                                        Heat a large skillet over medium-high heat. Cook ground beef until browned.
+                                    </li>
+                                    <li class="d-flex mt-3"><span
+                                            style="width: 40px; height: 40px; border-radius: 40%; background-color: #ff6900 ; color: white; "
+                                            class="p-3  d-flex justify-content-center align-items-center  me-2  ">2</span>
+                                        Add diced onion and cook until softened, about 5 minutes
+                                    </li>
+                                    <li class="d-flex mt-3"><span
+                                            style="width: 40px; height: 40px; border-radius: 40%; background-color: #ff6900 ; color: white; "
+                                            class="p-3  d-flex justify-content-center align-items-center  me-2  ">3</span>
+                                        Stir in taco seasoning and 1/2 cup water. Simmer for 10 minutes.
+                                    </li>
+                                    <li class="d-flex mt-3"><span
+                                            style="width: 40px; height: 40px; border-radius: 40%; background-color: #ff6900 ; color: white; "
+                                            class="p-3  d-flex justify-content-center align-items-center  me-2  ">4</span>
+                                        Warm taco shells according to package directions.
+                                    </li>
+                                    <li class="d-flex mt-3"><span
+                                            style="width: 40px; height: 40px; border-radius: 40%; background-color: #ff6900 ; color: white; "
+                                            class="p-3  d-flex justify-content-center align-items-center  me-2  ">5</span>
+                                        Fill each shell with seasoned beef.
+                                    </li>
+
+                                </ul>
+                            </div>
+                            <div class="tab-pane fade" id="Nutrition-tab-pane" role="tabpanel"
+                                aria-labelledby="Nutrition-tab" tabindex="0">
+                                <div id="nutrition" class="row">
+                                    <div class="col-md-6">
+                                        <div style="background-color: #f9fafb; border-radius: 10px;"
+                                            class="inner d-flex justify-content-between align-items-center mt-4 p-3">
+                                            <div class="d-flex align-items-center gap-2">
+
+                                                <div style="background-color: #ffedd4; border-radius: 20%;  "
+                                                    class="logo p-2 "> <i class="fa-solid fa-fire"
+                                                        style="color: #f47825;"></i>
+                                                </div>
+                                                <span>Calories</span>
+                                            </div>
+                                            <span>420 kcal</span>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <div style="background-color: #f9fafb; border-radius: 10px;"
+                                            class="inner d-flex justify-content-between align-items-center mt-4 p-3 ">
+                                            <div class="d-flex align-items-center gap-2">
+
+                                                <div style="background-color: #dbeafe; border-radius: 20%;  "
+                                                    class="logo p-2 "> <i class="fa-solid fa-dumbbell"
+                                                        style="color: #3ca2e2;"></i>
+                                                </div>
+                                                <span>Protein</span>
+                                            </div>
+                                            <span>26g</span>
+                                        </div>
+
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div style="background-color: #f9fafb;  border-radius: 10px;"
+                                            class="inner d-flex justify-content-between align-items-center mt-4 p-3">
+                                            <div class="d-flex align-items-center gap-2">
+
+                                                <div style="background-color: #fef9c2; border-radius: 20%;  "
+                                                    class="logo p-2 "> <i class="fa-solid fa-wheat-awn"
+                                                        style="color: #b5941c;"></i>
+                                                </div>
+                                                <span>Carbohydrates
+                                                </span>
+                                            </div>
+                                            <span>32g</span>
+                                        </div>
+
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div style="background-color: #f9fafb;  border-radius: 10px;"
+                                            class="inner d-flex justify-content-between align-items-center mt-4 p-3">
+                                            <div class="d-flex align-items-center gap-2">
+
+                                                <div style="background-color: #ffe2e2; border-radius: 20%;  "
+                                                    class="logo p-2 "> <i class="fa-solid fa-droplet"
+                                                        style="color: #d90808;"></i>
+                                                </div>
+                                                <span>Fat</span>
+                                            </div>
+                                            <span>20g</span>
+                                        </div>
+
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div style="background-color: #f9fafb;  border-radius: 10px;"
+                                            class="inner d-flex justify-content-between align-items-center mt-4 p-3">
+                                            <div class="d-flex align-items-center gap-2">
+
+                                                <div style="background-color: #dcfce7; border-radius: 20%;  "
+                                                    class="logo p-2 "> <i class="fa-solid fa-seedling"
+                                                        style="color: #48cb4a;"></i>
+                                                </div>
+                                                <span>Fiber</span>
+                                            </div>
+                                            <span>4g</span>
+                                        </div>
+
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div style="background-color: #f9fafb;  border-radius: 10px;"
+                                            class="inner d-flex justify-content-between align-items-center mt-4 p-3">
+                                            <div class="d-flex align-items-center gap-2">
+
+                                                <div style="background-color: #fce7f3; border-radius: 20%;  "
+                                                    class="logo p-2 "> <i class="fa-solid fa-cube fa-rotate-by"
+                                                        style="color: #d72dd7; --fa-rotate-angle: 360deg;"></i>
+                                                </div>
+                                                <span>Sodium</span>
+                                            </div>
+                                            <span>780mg</span>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="Tips-tab-pane" role="tabpanel" aria-labelledby="Tips-tab"
+                                tabindex="0">
+                                <div id="chefsTips" class="inner d-flex flex-column gap-1">
+                                    <div style="border-radius: 10px; background-color: rgb(250, 208, 177);"
+                                        class=" d-flex align-items-center border-start border-4 mt-4 border-warning bg-warning-subtle ">
+                                        <div style="background-color: #e17100; border-radius: 50%;" class="check ms-3">
+                                            <i class="fa-solid fa-check" style="color: #ffffff;"></i>
+                                        </div>
+                                        <div class="warning-details p-3 ">
+                                            <h5 style=" font-size: 15px;" class=" m-0 ">Drain excess fat from
+                                                beef for healthier tacos
+                                            </h5>
+
+                                        </div>
+                                    </div>
+                                    <div style="border-radius: 10px; background-color: rgb(250, 208, 177);"
+                                        class="warning d-flex align-items-center border-start border-4 mt-4 border-warning bg-warning-subtle ">
+                                        <div style="background-color: #e17100; border-radius: 50%;" class="check ms-3">
+                                            <i class="fa-solid fa-check" style="color: #ffffff;"></i>
+                                        </div>
+                                        <div class="warning-details p-3 ">
+                                            <h5 style=" font-size: 15px;" class=" m-0 ">Warm shells in oven for better
+                                                texture
+                                            </h5>
+
+                                        </div>
+                                    </div>
+                                    <div style="border-radius: 10px; background-color: rgb(250, 208, 177);"
+                                        class="warning d-flex align-items-center border-start border-4 mt-4 border-warning bg-warning-subtle ">
+                                        <div style="background-color: #e17100; border-radius: 50%;" class="check ms-3">
+                                            <i class="fa-solid fa-check" style="color: #ffffff;"></i>
+                                        </div>
+                                        <div class="warning-details p-3 ">
+                                            <h5 style=" font-size: 15px;" class=" m-0 ">Prepare all toppings before
+                                                cooking
+                                                beef
+                                            </h5>
+
+                                        </div>
+                                    </div>
+                                    <div style="border-radius: 10px; background-color: rgb(250, 208, 177);"
+                                        class="warning d-flex align-items-center border-start border-4 mt-4 border-warning bg-warning-subtle ">
+                                        <div style="background-color: #e17100; border-radius: 50%;" class="check ms-3">
+                                            <i class="fa-solid fa-check" style="color: #ffffff;"></i>
+                                        </div>
+                                        <div class="warning-details p-3 ">
+                                            <h5 style=" font-size: 15px;" class=" m-0 ">Use ground turkey for a lighter
+                                                option
+                                            </h5>
+
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                            </div>
+                            <button id="change-with-btn"
+                                style="width: fit-content; background-color:orangered ; color: white; border-radius: 20px; "
+                                class="p-3  mt-3 ms-4 btn-last ">
+                                <i class="fa-solid fa-rotate" style="color: #ffffff;"></i>
+                                Try Another Recipe
+                            </button>
+                        </div>
+
+
+                    </div>
+
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- end content-------------------------------------------------------------------->
+
+
+
+
+    <script src=" js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
